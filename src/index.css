@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-metallic-silver: #B9C2CB;
+    --color-titanium-grey: #77838F;
+    --color-electric-cobalt: #2459A6;
+    --color-champagne-gold: #D1B477;
+    --color-ice-grey: #EDF1F4;
+    --color-warm-ivory: #FAF8F2;
+    --color-deep-slate: #303B46;
+    --color-pure-white: #FFFFFF;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF8F2;
+    color: #303B46;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #FAF8F2;
+    color: #303B46;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Barlow', sans-serif;
+    text-wrap: balance;
+  }
+}
+
+/* Subtle architectural ambient surface sheen (compositor-safe, bright editorial motion) */
+@keyframes surfaceSheen {
+  0% {
+    transform: translate3d(-4%, 0, 0);
+  }
+  50% {
+    transform: translate3d(4%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-4%, 0, 0);
+  }
+}
+
+.ambient-surface-motion {
+  animation: surfaceSheen 18s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .ambient-surface-motion {
+    animation: none;
+  }
+}
+
+/* Editorial underline hover for borderless CTAs & navigation */
+.borderless-cta-line {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  border: none;
+  background: transparent;
+  padding: 0.35rem 0;
+  cursor: pointer;
+}
+
+.borderless-cta-line::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1.5px;
+  background-color: currentColor;
+  transform: scaleX(0.32);
+  transform-origin: left center;
+  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.borderless-cta-line:hover::after,
+.borderless-cta-line:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Custom subtle scrollbar for horizontal architectural sequence */
+.editorial-scroll::-webkit-scrollbar {
+  height: 4px;
+}
+
+.editorial-scroll::-webkit-scrollbar-track {
+  background: #EDF1F4;
+}
+
+.editorial-scroll::-webkit-scrollbar-thumb {
+  background: #77838F;
+}
