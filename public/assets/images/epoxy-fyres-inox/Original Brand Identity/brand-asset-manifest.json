@@ -1,0 +1,34 @@
+{
+  "brand": "EPOXY FYRES INOX",
+  "instagramHandle": "@epoxyfyresinox",
+  "instagramUrl": "https://www.instagram.com/epoxyfyresinox/",
+  "verifiedInstagramStatus": {
+    "postsReported": 1,
+    "followersApprox": 71,
+    "followingApprox": 23,
+    "publicDownloadAccess": "Blocked by Instagram authentication redirect (HTTP 302 to /accounts/login/); no unauthenticated post media or profile avatar could be extracted.",
+    "verifiedEmail": null,
+    "verifiedPhone": null,
+    "verifiedLocation": null
+  },
+  "organizedAssetDirectories": [
+    "Original Brand Identity",
+    "Logo",
+    "Metallic Epoxy",
+    "Flake Flooring",
+    "Industrial Epoxy",
+    "Concrete Polishing",
+    "Residential Projects",
+    "Commercial Projects",
+    "Installation Process",
+    "Equipment & Tools"
+  ],
+  "supplementaryArchitecturalReferences": [
+    "/src/assets/images/hero_metallic_showroom_1796385139070.jpg",
+    "/src/assets/images/metallic_epoxy_closeup_1796385139823.jpg",
+    "/src/assets/images/flake_flooring_studio_1796385140314.jpg",
+    "/src/assets/images/industrial_epoxy_facility_1796385140243.jpg",
+    "/src/assets/images/concrete_polishing_gallery_1796385141551.jpg",
+    "/src/assets/images/installation_process_prep_1796385141233.jpg"
+  ]
+}
