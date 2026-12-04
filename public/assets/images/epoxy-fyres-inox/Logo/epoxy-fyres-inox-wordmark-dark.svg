@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" fill="none">
+  <rect x="4" y="4" width="64" height="64" fill="#303B46" />
+  <path d="M16 18H56V24H24V31H48V37H24V44H56V50H16V18Z" fill="#FAF8F2" />
+  <path d="M44 31L56 31L50 44L38 44L44 31Z" fill="#D1B477" />
+  <rect x="16" y="54" width="40" height="2.5" fill="#2459A6" />
+  <text x="84" y="46" fill="#1E2730" font-family="Barlow, sans-serif" font-weight="800" font-size="28" letter-spacing="-0.5">EPOXY FYRES INOX</text>
+</svg>
